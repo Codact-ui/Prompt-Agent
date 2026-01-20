@@ -45,7 +45,6 @@ __pycache__/
 *.py[cod]
 
 # Test and debug files
-test_*.py
 check_*.py
 inspect_*.py
 request.json
